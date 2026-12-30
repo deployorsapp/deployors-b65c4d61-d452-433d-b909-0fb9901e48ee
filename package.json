@@ -1,0 +1,9 @@
+{
+  "name": "deployors-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "رَشّة | عطور تترك أثرًا",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
