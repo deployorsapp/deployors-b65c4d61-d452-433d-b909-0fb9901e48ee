@@ -19,6 +19,7 @@
 - `styles/products.css`
 - `styles/sections.css`
 - `styles/drawer.css`
+- `styles/cart-close.css`
 - `styles/accounts.css`
 - `styles/responsive.css`
 - `styles/animations.css`

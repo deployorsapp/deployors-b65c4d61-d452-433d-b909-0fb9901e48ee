@@ -1,0 +1,5 @@
+
+[data-cart] .cart-close-mark{position:relative;display:block;width:20px;height:20px;color:var(--accent)}
+[data-cart] .cart-close-mark:before,[data-cart] .cart-close-mark:after{content:"";position:absolute;top:9px;left:2px;width:16px;height:2px;border-radius:999px;background:currentColor}
+[data-cart] .cart-close-mark:before{transform:rotate(45deg)}
+[data-cart] .cart-close-mark:after{transform:rotate(-45deg)}
