@@ -19,6 +19,7 @@
 - `styles/products.css`
 - `styles/sections.css`
 - `styles/drawer.css`
+- `styles/accounts.css`
 - `styles/responsive.css`
 - `styles/animations.css`
 - `styles/deployors-media.css`
@@ -30,6 +31,7 @@
 - `scripts/catalog.js`
 - `scripts/cart.js`
 - `scripts/orders.js`
+- `scripts/accounts.js`
 - `scripts/subscribe.js`
 - `scripts/app.js`
 - `scripts/deployors-media.js`

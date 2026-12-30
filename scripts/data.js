@@ -10,7 +10,7 @@ let products=[
 {id:"p7",name:"صباح الندى",category:"منعشة",desc:"رائحة خفيفة مستوحاة من نضارة الصباح.",price:159,photo:"perfume-glass",options:["50 مل","100 مل"]},
 {id:"p8",name:"مسك الحرير",category:"شرقية",desc:"نفحات مسك دافئة بطابع ناعم.",price:199,photo:"perfume-oud",options:["50 مل","100 مل"]}
 ];
-const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const $=s=>document.querySelector(s),$$=s=>Array.from(document.querySelectorAll(s));
 const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const money=n=>`${Number(n).toLocaleString("en-US")} ${currency}`;
 const photos=["perfume-glass","perfume-oud","perfume-gold"];
